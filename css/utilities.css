@@ -1,0 +1,5 @@
+.flex { display: flex; }
+.center { justify-content: center; align-items: center; }
+.mt-1 { margin-top: 1rem; }
+.mb-1 { margin-bottom: 1rem; }
+.p-1 { padding: 1rem; }

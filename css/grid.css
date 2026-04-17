@@ -1,0 +1,43 @@
+/* ============================================
+   GRID SYSTEM
+   ============================================ */
+
+:root {
+    --grid-gap: 1rem;
+}
+
+/* Grid container */
+.ui-grid {
+    display: grid;
+    gap: var(--grid-gap);
+}
+
+/* Column presets */
+.ui-grid-1 { grid-template-columns: repeat(1, 1fr); }
+.ui-grid-2 { grid-template-columns: repeat(2, 1fr); }
+.ui-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.ui-grid-4 { grid-template-columns: repeat(4, 1fr); }
+.ui-grid-5 { grid-template-columns: repeat(5, 1fr); }
+.ui-grid-6 { grid-template-columns: repeat(6, 1fr); }
+
+/* Responsive helpers */
+@media (max-width: 900px) {
+    .ui-grid-3, .ui-grid-4, .ui-grid-5, .ui-grid-6 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .ui-grid-2, .ui-grid-3, .ui-grid-4, .ui-grid-5, .ui-grid-6 {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* Grid item utility */
+.ui-grid-item {
+    background: rgba(255,255,255,0.1);
+    padding: 1rem;
+    border-radius: 8px;
+    color: var(--text-color);
+    backdrop-filter: blur(4px);
+}

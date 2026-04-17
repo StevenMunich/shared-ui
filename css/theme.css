@@ -1,0 +1,39 @@
+body.theme-default {
+    --bg-image: none;
+    --text-color: #fff;
+}
+
+body.theme-lava {
+    --bg-image: url("../assets/themes/lava.jpg");
+    --text-color: #fff;
+}
+
+body.theme-space {
+    --bg-image: url("../assets/themes/space.gif");
+    --text-color: #88aaff;
+}
+
+body.theme-winter {
+    --bg-image: url("../assets/themes/winter.jpg");
+    --text-color: #003;
+}
+
+body.theme-ocean {
+    --bg-image: url("../assets/themes/ocean.jpg");
+    --text-color: #fff;
+}
+
+body.theme-garden {
+    --bg-image: url("../assets/themes/garden.jpg");
+    --text-color: #fff;
+}
+
+body.theme-moon {
+    --bg-image: url("../assets/themes/moon.jpg");
+    --text-color: #fff;
+}
+
+body.theme-monkey {
+    --bg-image: url("../assets/themes/monkey.jpg");
+    --text-color: #fff;
+}

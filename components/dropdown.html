@@ -1,0 +1,36 @@
+<div class="ui-dropdown">
+    <button class="ui-dropdown-toggle">
+        Select an option ▼
+    </button>
+
+    <ul class="ui-dropdown-menu">
+        <li data-value="option1">Option 1</li>
+        <li data-value="option2">Option 2</li>
+        <li data-value="option3">Option 3</li>
+    </ul>
+</div>
+
+<script>
+(function() {
+    const dropdown = document.currentScript.previousElementSibling;
+    const toggle = dropdown.querySelector(".ui-dropdown-toggle");
+    const menu = dropdown.querySelector(".ui-dropdown-menu");
+
+    toggle.addEventListener("click", () => {
+        menu.classList.toggle("open");
+    });
+
+    menu.querySelectorAll("li").forEach(item => {
+        item.addEventListener("click", () => {
+            toggle.textContent = item.textContent + " ▼";
+            menu.classList.remove("open");
+        });
+    });
+
+    document.addEventListener("click", (e) => {
+        if (!dropdown.contains(e.target)) {
+            menu.classList.remove("open");
+        }
+    });
+})();
+</script>

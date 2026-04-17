@@ -1,0 +1,145 @@
+.nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+
+.ui-btn {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.15);
+    color: var(--text-color);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.ui-btn:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+.ui-btn:active {
+    transform: scale(0.97);
+}
+
+
+
+
+
+
+
+.ui-card {
+    background: rgba(0,0,0,0.4);
+    padding: 1.2rem;
+    border-radius: 10px;
+    color: var(--text-color);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    max-width: 400px;
+}
+
+
+
+
+.ui-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+}
+
+
+
+
+
+
+.ui-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,0,0,0.7);
+    padding: 1.5rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    display: none;
+    color: var(--text-color);
+    backdrop-filter: blur(8px);
+}
+
+.ui-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ui-modal-close {
+    background: none;
+    border: none;
+    color: var(--text-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+
+.ui-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.ui-dropdown-toggle {
+    padding: 0.6rem 1rem;
+    background: rgba(255,255,255,0.15);
+    border: none;
+    border-radius: 6px;
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+.ui-dropdown-menu {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(6px);
+    border-radius: 6px;
+    padding: 0.5rem 0;
+    list-style: none;
+    margin: 0;
+    width: 160px;
+    display: none;
+}
+
+.ui-dropdown-menu.open {
+    display: block;
+}
+
+.ui-dropdown-menu li {
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    color: var(--text-color);
+}
+
+.ui-dropdown-menu li:hover {
+    background: rgba(255,255,255,0.15);
+}
+
